@@ -28,3 +28,18 @@ if ace_in_total > 21 or ace_in_total == 0:
    print(total)
 else:
    print(total,"または",ace_in_total)
+
+if total == 21 or ace_in_total == 21:
+   print("ブラックジャック達成")
+   print("おめでとうございます！")
+
+while total < 21:
+   choice_card = random.choice(cards)
+   your_card.append(choice_card)
+   if choice_card == "A":
+      total += 1
+      ace_count += 1
+   elif choice_card == "J" or choice_card == "Q" or choice_card == "K":
+      total += 10
+   else:
+      total += choice_card
