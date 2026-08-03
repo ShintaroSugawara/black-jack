@@ -6,7 +6,6 @@ your_card = []
 total = 0
 ace_count = 0
 
-
 def draw_card():
     global total, ace_count
 
