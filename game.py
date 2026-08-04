@@ -29,8 +29,10 @@ def get_score():
 def show_cards():
     print("あなたのカード：", your_card)
 
-    if ace_count > 0 and total + 10 <= 21:
-        print("合計：", total, "または", total + 10)
+    score = get_score()
+    
+    if score != total:
+        print("合計：", total, "または", score)
     else:
         print("合計：", total)
 
